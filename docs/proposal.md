@@ -1,4 +1,4 @@
-# MotionLink
+# PocketAxis
 
 **A second phone becomes a motion controller for an original first-person 3D game.**
 
@@ -6,7 +6,7 @@ iQOO Builders Cup · Round 1 idea proposal
 
 ## The problem
 
-On a phone, the same surface has to show the game and absorb the player’s inputs. In a first-person game, thumbs can cover part of the view while the player tries to move and look in different directions. A dedicated controller frees up the screen, but adds a device the player may have to buy and carry. MotionLink puts an available second Android phone to work as the input device, using its motion sensors, touch surface, and vibration motor.
+On a phone, the same surface has to show the game and absorb the player’s inputs. In a first-person game, thumbs can cover part of the view while the player tries to move and look in different directions. A dedicated controller frees up the screen, but adds a device the player may have to buy and carry. PocketAxis puts an available second Android phone to work as the input device, using its motion sensors, touch surface, and vibration motor.
 
 ## What we will build
 

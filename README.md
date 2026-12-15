@@ -1,10 +1,10 @@
-# MotionLink
+# PocketAxis
 
 **Turn a second Android phone into a motion controller for 3D games.**
 
-MotionLink is a proposal for the **iQOO Builders Cup**. The iQOO 16 runs an original first-person game and hosts a local input session. A second Android phone controls the view with its motion sensors, moves the character with a thumbstick, and vibrates when the game confirms an action or floor transition. An optional Arduino UNO Q adds tactile buttons. An optional Raspberry Pi camera lets the team turn a small physical model into a playable scene.
+PocketAxis is a proposal for the **iQOO Builders Cup**. The iQOO 16 runs an original first-person game and hosts a local input session. A second Android phone controls the view with its motion sensors, moves the character with a thumbstick, and vibrates when the game confirms an action or floor transition. An optional Arduino UNO Q adds tactile buttons. An optional Raspberry Pi camera lets the team turn a small physical model into a playable scene.
 
-The first deliverable is a two-phone Android demo. The long-term goal is a reusable input adapter for games that integrate MotionLink or support compatible controller input. Support for individual commercial games would require separate validation.
+The first deliverable is a two-phone Android demo. The long-term goal is a reusable input adapter for games that integrate PocketAxis or support compatible controller input. Support for individual commercial games would require separate validation.
 
 | Document | Purpose |
 | --- | --- |
